@@ -61,12 +61,12 @@ tiens bizarre, dans les listes ci-dessous il manque les tags : information, stat
 
 ### aerialway
 https://taginfo.geofabrik.de/europe:france/keys/aerialway
-def_poi_mapping_aerialway: &poi_mapping_aerialway
+
   - station
 
 ### amenity
 https://taginfo.geofabrik.de/europe:france/keys/amenity
-def_poi_mapping_amenity: &poi_mapping_amenity
+
   - arts_centre
   - atm
   - bank ✅​
@@ -126,7 +126,7 @@ def_poi_mapping_amenity: &poi_mapping_amenity
 
 ### barrier
 https://taginfo.geofabrik.de/europe:france/keys/barrier
-def_poi_mapping_barrier: &poi_mapping_barrier
+
   - bollard
   - border_control
   - cycle_barrier
@@ -138,24 +138,24 @@ def_poi_mapping_barrier: &poi_mapping_barrier
 
 ### building
 https://taginfo.geofabrik.de/europe:france/keys/building
-def_poi_mapping_building: &poi_mapping_building
+
   - dormitory
 
 ### highway
 https://taginfo.geofabrik.de/europe:france/keys/highway
-def_poi_mapping_highway: &poi_mapping_highway
+
   - bus_stop
 
 ### historic
 https://taginfo.geofabrik.de/europe:france/keys/historic
-def_poi_mapping_historic: &poi_mapping_historic
+
   - monument
   - castle
   - ruins
 
 ### landuse
 https://taginfo.geofabrik.de/europe:france/keys/landuse
-def_poi_mapping_landuse: &poi_mapping_landuse
+
   - basin
   - brownfield
   - cemetery
@@ -164,7 +164,7 @@ def_poi_mapping_landuse: &poi_mapping_landuse
 
 ### leisure
 https://taginfo.geofabrik.de/europe:france/keys/leisure
-def_poi_mapping_leisure: &poi_mapping_leisure
+
   - dog_park
   - escape_game
   - garden
@@ -184,7 +184,7 @@ def_poi_mapping_leisure: &poi_mapping_leisure
 
 ### office
 https://taginfo.geofabrik.de/europe:france/keys/office
-def_poi_mapping_office: &poi_mapping_office
+
   - accountant
   - advertising_agency
   - architect
@@ -248,7 +248,7 @@ def_poi_mapping_office: &poi_mapping_office
 
 ### railway
 https://taginfo.geofabrik.de/europe:france/keys/railway
-def_poi_mapping_railway: &poi_mapping_railway
+
   - halt
   - station
   - subway_entrance
@@ -257,7 +257,7 @@ def_poi_mapping_railway: &poi_mapping_railway
 
 ### shop
 https://taginfo.geofabrik.de/europe:france/keys/shop
-def_poi_mapping_shop: &poi_mapping_shop
+
   - accessories
   - alcohol
   - antiques
@@ -342,11 +342,11 @@ def_poi_mapping_shop: &poi_mapping_shop
   - watches
   - weapons
   - wholesale
-  - wine
+  - wine ⚠️​ l'icone s'appelle bootle
 
 ### sport
 https://taginfo.geofabrik.de/europe:france/keys/sport
-def_poi_mapping_sport: &poi_mapping_sport
+
   - american_football
   - archery
   - athletics ✅​
@@ -428,7 +428,7 @@ def_poi_mapping_sport: &poi_mapping_sport
 
 ### tourism
 https://taginfo.geofabrik.de/europe:france/keys/tourism
-def_poi_mapping_tourism: &poi_mapping_tourism
+
   - alpine_hut
   - aquarium
   - artwork ✅​
@@ -451,7 +451,7 @@ def_poi_mapping_tourism: &poi_mapping_tourism
 
 ### waterway
 https://taginfo.geofabrik.de/europe:france/keys/waterway
-def_poi_mapping_waterway: &poi_mapping_waterway
+
   - dock
 
 
@@ -479,7 +479,7 @@ Liste des icones disponibles dans cartes.app mais **dont le nom n'existe pas** d
 
 ### more : commerces de bouche
 - meat ⚠️ à renommer butcher
-- bottle
+- bottle ⚠️ à renommer wine
 - candy
 - cheese
 - ice-cream ⚠️ à renommer ice_cream
