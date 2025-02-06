@@ -1,3 +1,5 @@
+# Comparaison entre POIs OpenMapTiles et catégories cartes.app
+
 Comparaison réalisée le 6 février 2025
 
 # Valeurs de class/subclass du schéma OpenMapTiles
