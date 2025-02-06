@@ -6,7 +6,8 @@ Listes des class et subclass du layer POI dans le schéma OpenMapTiles.
 
 Plus d'infos :
 - https://openmaptiles.org/schema/#poi
-- https://github.com/openmaptiles/openmaptiles/tree/master/layers/poi -> ficheir mapping.yaml (car poi.yaml n'est pas à jour)
+- https://github.com/openmaptiles/openmaptiles/tree/master/layers/poi
+  - valeurs récupérées dans le fichier mapping.yaml (car poi.yaml n'est pas à jour)
 
 Les valeurs notées ✅​ ont une icone dans cartes.app. La comparaison a été faite avec [categories.yaml](https://github.com/cartesapp/cartes/blob/master/app/categories.yaml) et [moreCategories.yaml](https://github.com/cartesapp/cartes/blob/master/app/moreCategories.yaml) et pas avec les fichiers svg en eux-même (mais ça devrait revenir au même ?)
 
@@ -45,7 +46,7 @@ Les valeurs notées ⚠️ ont une icone dans cartes.app qui pourrait être util
 - stadium ✅​
 - art_gallery
 - clothing_store
-- swimming ⚠️​ l'icone s'appelle swimming_outdoor
+- swimming ⚠️​ l'icone s'appelle swimming_outdoor, mais il y a aussi swimming_pool dans les subclass
 - castle
 - atm
 - fuel ⚠️​ l'icone s'appelle essence
@@ -453,11 +454,11 @@ def_poi_mapping_waterway: &poi_mapping_waterway
 Liste des icones disponibles dans cartes.app mais **dont le nom n'existe pas** dans le schéma OpenMapTiles
 
 ### categories
-- water -> à renommer drinking_water
+- water ⚠️ à renommer drinking_water
 - tree
 
 ### more : restaurant
-- fastfood -> à renommer fast_food
+- fastfood ⚠️ à renommer fast_food
 - pizza
 - sushi
 - veg
@@ -467,15 +468,15 @@ Liste des icones disponibles dans cartes.app mais **dont le nom n'existe pas** d
 - cigarette
 - bottle
 - bubbletea
-- water -> à renommer drinking_water
+- water ⚠️ à renommer drinking_water
 - tea
 
 ### more : commerces de bouche
-- meat -> à renommer en butcher
+- meat ⚠️ à renommer butcher
 - bottle
 - candy
 - cheese
-- ice-cream -> à renommer ice_cream
+- ice-cream ⚠️ à renommer ice_cream
 - honey (inactif car pas d'icone)
 - fish
 - grapes (pour primeur)
@@ -485,34 +486,34 @@ Liste des icones disponibles dans cartes.app mais **dont le nom n'existe pas** d
 - beach
 
 ### more : santé
-- tooth -> à renommer dentist
+- tooth ⚠️ à renommer dentist
 - nurse
 
 ### more : culture
-- book -> à renommer en books ?
+- book ⚠️ à renommer en books ? ou en library ?
 
 ### more : tourisme
-- picnic -> à renommer en picnic_site ?
-- camping -> à renommer en campsite
+- picnic ⚠️ à renommer en picnic_site
+- camping ⚠️ à renommer en campsite (class) ou en camp_site (subclass) ...
 
 ### more : déplacements
 - train
-- bicycle-parking -> à renommer en bicycle_parking
+- bicycle-parking ⚠️ à renommer en bicycle_parking
 - bicycle-parking-secured
 - bicycle_repair_station
-- essence -> à renommer en 
-- charging-station -> à renommer en charging_station
+- essence ⚠️ à renommer en fuel
+- charging-station ⚠️ à renommer en charging_station
 - compressed_air
 - car_pooling
 - mx_amenity_car_rental
 - wheelchair
 
 ### more : sports
-- gymnasium -> il existe gymnastics dans OMT
-- swimming_outdoor -> à renommer en swimming ou swimming_pool ... (les 2 existent ...)
+- gymnasium ⚠️ il existe gymnastics dans OMT mais c'est peut-être pas la même chose ?
+- swimming_outdoor ⚠️ à renommer en swimming (class) ou swimming_pool (subclass) ...
 - fitness_centre
 - fitness_station
 - horse_riding
 - iceskating
-- hillclimbing -> à renommer en climbing
-- surf -> à renommer en surfing
+- hillclimbing ⚠️ à renommer en climbing
+- surf ⚠️ à renommer en surfing
