@@ -449,7 +449,7 @@ def_poi_mapping_waterway: &poi_mapping_waterway
   - dock
 
 
-# icones cartes.app
+# Noms des icones cartes.app si différents
 
 Liste des icones disponibles dans cartes.app mais **dont le nom n'existe pas** dans le schéma OpenMapTiles
 
