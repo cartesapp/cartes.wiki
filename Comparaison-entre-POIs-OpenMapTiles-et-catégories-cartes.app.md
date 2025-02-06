@@ -1,14 +1,16 @@
+Comparaison réalisée le 6 février 2025
+
 # Valeurs de class/subclass du schéma OpenMapTiles
 
 Listes des class et subclass du layer POI dans le schéma OpenMapTiles.
 
 Plus d'infos :
 - https://openmaptiles.org/schema/#poi
-- https://github.com/openmaptiles/openmaptiles/tree/master/layers/poi
+- https://github.com/openmaptiles/openmaptiles/tree/master/layers/poi -> ficheir mapping.yaml (car poi.yaml n'est pas à jour)
 
 Les valeurs notées ✅​ ont une icone dans cartes.app. La comparaison a été faite avec [categories.yaml](https://github.com/cartesapp/cartes/blob/master/app/categories.yaml) et [moreCategories.yaml](https://github.com/cartesapp/cartes/blob/master/app/moreCategories.yaml) et pas avec les fichiers svg en eux-même (mais ça devrait revenir au même ?)
 
-Liste récupérée le 6 février 2025 dans [openmaptiles/blob/master/layers/poi/mapping.yaml](https://github.com/openmaptiles/openmaptiles/blob/master/layers/poi/mapping.yaml) (poi.yaml n'était pas à jour !?!)
+Les valeurs notées ⚠️ ont une icone dans cartes.app qui pourrait être utilisée si on la renommait.
 
 ## valeurs possibles dans class
 - shop ✅​
