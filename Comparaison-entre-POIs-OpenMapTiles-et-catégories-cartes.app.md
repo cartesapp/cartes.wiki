@@ -24,7 +24,7 @@ Les valeurs notées ⚠️ ont une icone dans cartes.app qui pourrait être util
 - railway
 - aerialway
 - entrance
-- campsite ⚠️​ l'icone s'appelle camping
+- campsite ⚠️​ l'icone s'appelle camping, et il y a aussi une subclass camp_site
 - laundry
 - grocery
 - library ⚠️​ utiliser l'icone books ou book ?
@@ -46,7 +46,7 @@ Les valeurs notées ⚠️ ont une icone dans cartes.app qui pourrait être util
 - stadium ✅​
 - art_gallery
 - clothing_store
-- swimming ⚠️​ l'icone s'appelle swimming_outdoor, mais il y a aussi swimming_pool dans les subclass
+- swimming ⚠️​ l'icone s'appelle swimming_outdoor, et il y a aussi une subclass swimming_pool
 - castle
 - atm
 - fuel ⚠️​ l'icone s'appelle essence
