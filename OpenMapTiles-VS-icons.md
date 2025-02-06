@@ -185,13 +185,13 @@ https://taginfo.geofabrik.de/europe:france/keys/leisure
 ### office
 https://taginfo.geofabrik.de/europe:france/keys/office
 
-  - accountant  :paintbrush: très utilisé : icone à créer ?
+  - accountant  :art: très utilisé : icone à créer ?
   - advertising_agency
-  - architect  :paintbrush: très utilisé : icone à créer ?
-  - association  :paintbrush: très utilisé : icone à créer ?
+  - architect  :art: très utilisé : icone à créer ?
+  - association  :art: très utilisé : icone à créer ?
   - bail_bond_agent
   - charity
-  - company :paintbrush: très utilisé : icone à créer ?
+  - company :art: très utilisé : icone à créer ?
   - construction_company
   - consulting
   - cooperative
@@ -199,30 +199,30 @@ https://taginfo.geofabrik.de/europe:france/keys/office
   - coworking ✅​
   - diplomatic
   - educational_institution
-  - employment_agency :paintbrush: très utilisé : icone à créer ?
+  - employment_agency :art: très utilisé : icone à créer ?
   - energy_supplier
   - engineer
-  - estate_agent :paintbrush: très utilisé : icone à créer ?
+  - estate_agent :art: très utilisé : icone à créer ?
   - financial
   - financial_advisor
   - forestry
   - foundation
   - geodesist
-  - government  :paintbrush: très utilisé : icone à créer ?
+  - government  :art: très utilisé : icone à créer ?
   - graphic_design
   - guide
   - harbour_master
   - health_insurance
-  - insurance :paintbrush: très utilisé : icone à créer ?
+  - insurance :art: très utilisé : icone à créer ?
   - interior_design
-  - it  :paintbrush: très utilisé : icone à créer ?
-  - lawyer  :paintbrush: très utilisé : icone à créer ?
+  - it  :art: très utilisé : icone à créer ?
+  - lawyer  :art: très utilisé : icone à créer ?
   - logistics
   - marketing
   - moving_company
   - newspaper ✅​
   - ngo
-  - notary  :paintbrush: très utilisé : icone à créer ?
+  - notary  :art: très utilisé : icone à créer ? :art: 
   - physician
   - political_party
   - private_investigator
