@@ -60,12 +60,12 @@ Les valeurs de subclass sont les valeurs des tags : amenity, barrier, historic, 
 tiens bizarre, dans les listes ci-dessous il manque les tags : information, station et religion.
 
 ### aerialway
-http://taginfo.openstreetmap.org/keys/aerialway###values
+https://taginfo.geofabrik.de/europe:france/keys/aerialway
 def_poi_mapping_aerialway: &poi_mapping_aerialway
   - station
 
 ### amenity
-http://taginfo.openstreetmap.org/keys/amenity###values
+https://taginfo.geofabrik.de/europe:france/keys/amenity
 def_poi_mapping_amenity: &poi_mapping_amenity
   - arts_centre
   - atm
@@ -125,7 +125,7 @@ def_poi_mapping_amenity: &poi_mapping_amenity
   - waste_basket
 
 ### barrier
-http://taginfo.openstreetmap.org/keys/barrier###values
+https://taginfo.geofabrik.de/europe:france/keys/barrier
 def_poi_mapping_barrier: &poi_mapping_barrier
   - bollard
   - border_control
@@ -137,24 +137,24 @@ def_poi_mapping_barrier: &poi_mapping_barrier
   - toll_booth
 
 ### building
-http://taginfo.openstreetmap.org/keys/building###values
+https://taginfo.geofabrik.de/europe:france/keys/building
 def_poi_mapping_building: &poi_mapping_building
   - dormitory
 
 ### highway
-see http://taginfo.openstreetmap.org/keys/highway###values
+https://taginfo.geofabrik.de/europe:france/keys/highway
 def_poi_mapping_highway: &poi_mapping_highway
   - bus_stop
 
 ### historic
-see http://taginfo.openstreetmap.org/keys/historic###values
+https://taginfo.geofabrik.de/europe:france/keys/historic
 def_poi_mapping_historic: &poi_mapping_historic
   - monument
   - castle
   - ruins
 
 ### landuse
-see http://taginfo.openstreetmap.org/keys/landuse###values
+https://taginfo.geofabrik.de/europe:france/keys/landuse
 def_poi_mapping_landuse: &poi_mapping_landuse
   - basin
   - brownfield
@@ -163,7 +163,7 @@ def_poi_mapping_landuse: &poi_mapping_landuse
   - winter_sports
 
 ### leisure
-see http://taginfo.openstreetmap.org/keys/leisure###values
+https://taginfo.geofabrik.de/europe:france/keys/leisure
 def_poi_mapping_leisure: &poi_mapping_leisure
   - dog_park
   - escape_game
@@ -183,7 +183,7 @@ def_poi_mapping_leisure: &poi_mapping_leisure
   - water_park
 
 ### office
-see http://taginfo.openstreetmap.org/keys/office###values
+https://taginfo.geofabrik.de/europe:france/keys/office
 def_poi_mapping_office: &poi_mapping_office
   - accountant
   - advertising_agency
@@ -247,7 +247,7 @@ def_poi_mapping_office: &poi_mapping_office
   - wedding_planner
 
 ### railway
-see http://taginfo.openstreetmap.org/keys/railway###values
+https://taginfo.geofabrik.de/europe:france/keys/railway
 def_poi_mapping_railway: &poi_mapping_railway
   - halt
   - station
@@ -256,7 +256,7 @@ def_poi_mapping_railway: &poi_mapping_railway
   - tram_stop
 
 ### shop
-see http://taginfo.openstreetmap.org/keys/shop###values
+https://taginfo.geofabrik.de/europe:france/keys/shop
 def_poi_mapping_shop: &poi_mapping_shop
   - accessories
   - alcohol
@@ -345,7 +345,7 @@ def_poi_mapping_shop: &poi_mapping_shop
   - wine
 
 ### sport
-see http://taginfo.openstreetmap.org/keys/sport###values
+https://taginfo.geofabrik.de/europe:france/keys/sport
 def_poi_mapping_sport: &poi_mapping_sport
   - american_football
   - archery
@@ -373,7 +373,7 @@ def_poi_mapping_sport: &poi_mapping_sport
   - disc_golf
   - diving
   - dog_racing
-  - equestrian
+  - equestrian ⚠️​ l'icone s'appelle horse_riding
   - fatsal
   - field_hockey
   - free_flying
@@ -427,7 +427,7 @@ def_poi_mapping_sport: &poi_mapping_sport
   - yoga
 
 ### tourism
-see http://taginfo.openstreetmap.org/keys/tourism###values
+https://taginfo.geofabrik.de/europe:france/keys/tourism
 def_poi_mapping_tourism: &poi_mapping_tourism
   - alpine_hut
   - aquarium
@@ -450,7 +450,7 @@ def_poi_mapping_tourism: &poi_mapping_tourism
   - zoo
 
 ### waterway
-see http://taginfo.openstreetmap.org/keys/waterway###values
+https://taginfo.geofabrik.de/europe:france/keys/waterway
 def_poi_mapping_waterway: &poi_mapping_waterway
   - dock
 
@@ -519,7 +519,7 @@ Liste des icones disponibles dans cartes.app mais **dont le nom n'existe pas** d
 - swimming_outdoor ⚠️ à renommer en swimming (class) ou swimming_pool (subclass) ...
 - fitness_centre
 - fitness_station
-- horse_riding
+- horse_riding ⚠️ à renommer en equestrian
 - iceskating
 - hillclimbing ⚠️ à renommer en climbing
 - surf ⚠️ à renommer en surfing
