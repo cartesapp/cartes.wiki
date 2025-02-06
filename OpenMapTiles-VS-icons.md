@@ -185,13 +185,13 @@ https://taginfo.geofabrik.de/europe:france/keys/leisure
 ### office
 https://taginfo.geofabrik.de/europe:france/keys/office
 
-  - accountant
+  - accountant  :paintbrush: très utilisé : icone à créer ?
   - advertising_agency
-  - architect
-  - association
+  - architect  :paintbrush: très utilisé : icone à créer ?
+  - association  :paintbrush: très utilisé : icone à créer ?
   - bail_bond_agent
   - charity
-  - company
+  - company :paintbrush: très utilisé : icone à créer ?
   - construction_company
   - consulting
   - cooperative
@@ -199,30 +199,30 @@ https://taginfo.geofabrik.de/europe:france/keys/office
   - coworking ✅​
   - diplomatic
   - educational_institution
-  - employment_agency
+  - employment_agency :paintbrush: très utilisé : icone à créer ?
   - energy_supplier
   - engineer
-  - estate_agent
+  - estate_agent :paintbrush: très utilisé : icone à créer ?
   - financial
   - financial_advisor
   - forestry
   - foundation
   - geodesist
-  - government
+  - government  :paintbrush: très utilisé : icone à créer ?
   - graphic_design
   - guide
   - harbour_master
   - health_insurance
-  - insurance
+  - insurance :paintbrush: très utilisé : icone à créer ?
   - interior_design
-  - it
-  - lawyer
+  - it  :paintbrush: très utilisé : icone à créer ?
+  - lawyer  :paintbrush: très utilisé : icone à créer ?
   - logistics
   - marketing
   - moving_company
   - newspaper ✅​
   - ngo
-  - notary
+  - notary  :paintbrush: très utilisé : icone à créer ?
   - physician
   - political_party
   - private_investigator
