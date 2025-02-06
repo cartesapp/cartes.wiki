@@ -51,7 +51,11 @@ Les valeurs notées ⚠️ ont une icone dans cartes.app qui pourrait être util
 - atm
 - fuel ⚠️​ l'icone s'appelle essence
 
-## valeurs possibles dans subclass
+## valeurs possibles dans subclass (par tag OSM)
+
+Les valeurs de subclass sont les valeurs des tags : amenity, barrier, historic, information, landuse, leisure, railway, shop, sport, station, religion, tourism, aerialway, building, highway, office or waterway.
+
+tiens bizarre, dans les listes ci-dessous il manque les tags : information, station et religion.
 
 ### aerialway
 http://taginfo.openstreetmap.org/keys/aerialway###values
