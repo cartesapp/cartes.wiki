@@ -59,3 +59,5 @@ La base fait 2355 MB (cohérent avec [les exemples donnés ici](https://osm2pgsq
 ### on filtre
 
 les styles sont là : `/usr/share/osm2pgsql/default.style`
+
+`osm2pgsql -U etilene -d osm -c -S cartes-no-building.style --hstore --hstore-match-only bretagne-latest.osm.pbf`
