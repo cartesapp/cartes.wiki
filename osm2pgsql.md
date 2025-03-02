@@ -38,8 +38,10 @@ puis redémarrage `sudo service postgresql restart`
 
 récupération de bretagne-latest.osm.pbf chez [geofabrik](https://download.geofabrik.de/europe/france/bretagne.html) : 300 Mo
 
+lancement de l'import (en mode création = pas d'update possible après)
+
 `osm2pgsql -U etienne -d osm -c bretagne-latest.osm.pbf`
 
 ⚠️ j'ai eu des pb bizarre de user pour me connecter ...
 
-
+l'import prend 1'58
