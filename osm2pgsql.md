@@ -56,10 +56,17 @@ Processed 51667 relations in 10s - 5k/s
 
 La base fait 2355 MB (cohérent avec [les exemples donnés ici](https://osm2pgsql.org/doc/manual-v1.html#sizing))
 
-### on filtre
+### on filtre en mode match-only
 
 les styles sont là : `/usr/share/osm2pgsql/default.style`
 
-`osm2pgsql -U etilene -d osm -c -S cartes-no-building.style --hstore --hstore-match-only bretagne-latest.osm.pbf`
+```
+# With --hstore-match-only the behavior for tags is the same, but objects are
+# only kept if they have a non-NULL value in one of the columns.
+```
+donc il faut faire la liste de tous les tags qu'on veut garder. Un objet qui n'a aucun des tags listés n'est pas conservé
 
-taille 2555 MB ...
+`osm2pgsql -U etienne -d osm -c -S cartes-match-only.style --hstore --hstore-match-only bretagne-latest.osm.pbf`
+
+- que les amenity : 58 MB
+- que les leisure : 29 MB
