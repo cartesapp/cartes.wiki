@@ -36,6 +36,8 @@ puis redémarrage `sudo service postgresql restart`
 
 ## importer des données
 
+### cas de base : tout
+
 récupération de bretagne-latest.osm.pbf chez [geofabrik](https://download.geofabrik.de/europe/france/bretagne.html) : 300 Mo
 
 lancement de l'import (en mode création = pas d'update possible après)
@@ -44,4 +46,16 @@ lancement de l'import (en mode création = pas d'update possible après)
 
 ⚠️ j'ai eu des pb bizarre de user pour me connecter ...
 
-l'import prend 1'58
+l'import prend 1'58.
+
+```
+Processed 33164254 nodes in 3s - 11055k/s
+Processed 4335895 ways in 26s - 167k/s
+Processed 51667 relations in 10s - 5k/s
+```
+
+La base fait 2355 MB (cohérent avec [les exemples donnés ici](https://osm2pgsql.org/doc/manual-v1.html#sizing))
+
+### on filtre
+
+les styles sont là : `/usr/share/osm2pgsql/default.style`
