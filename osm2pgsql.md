@@ -69,7 +69,7 @@ donc il faut faire la liste de tous les tags qu'on veut garder. Un objet qui n'a
 `osm2pgsql -U etienne -d osm -c -S cartes-match-only.style --hstore --hstore-match-only bretagne-latest.osm.pbf`
 
 En mode match-only
-- tous les objets : 2519 Mb (avec option --hstore pour les garder tous même si pas de tag dans la liste)
+- tous les objets : 2519 MB (avec option --hstore pour les garder tous même si pas de tag dans la liste)
 - que les amenity : 58 MB
 - que les leisure : 29 MB
 - tous les tags listés dans `default.style` : 2509 MB
