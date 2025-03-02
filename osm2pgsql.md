@@ -73,5 +73,5 @@ En mode match-only
 - que les amenity : 58 MB
 - que les leisure : 29 MB
 - tous les tags listés dans `default.style` : 2509 MB
-- tous les tags listés dans `default.style` sauf buiding (élimine ceux qui n'ont que buiding et pas les autres tags listés) : 1373 MB
+- tous les tags listés dans `default.style` sauf building (élimine ceux qui n'ont que buiding et pas les autres tags listés) : 1373 MB
 - les tags présents dans `moreCategories.yaml` (amenity, diet, theme, shop, leisure, landuse, attraction, emergency, healthcare, tourism, natural, public_transport, bicycle_parking, parking_space, sport, cycling, office ) : 305 MB
