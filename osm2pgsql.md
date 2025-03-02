@@ -71,5 +71,5 @@ donc il faut faire la liste de tous les tags qu'on veut garder. Un objet qui n'a
 En mode match-only
 - que les amenity : 58 MB
 - que les leisure : 29 MB
-- tous les tags listés dans default : 2509 MB
-- tous les tags listés dans default sauf buiding (élimine ceux qui n'ont que buiding et pas les autres) : 1373 MB
+- tous les tags listés dans `default.style` : 2509 MB
+- tous les tags listés dans `default.style` sauf buiding (élimine ceux qui n'ont que buiding et pas les autres tags listés) : 1373 MB
