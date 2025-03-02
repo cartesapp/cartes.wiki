@@ -1,0 +1,45 @@
+
+## installer osm2pgsql
+
+https://osm2pgsql.org/doc/install.html
+
+`sudo apt install osm2pgsql`
+
+⚠️​ je suis sur ubuntu 22 => installe osm2pgsql 1.6.0 (version de janvier 2022) alors qu'on en est à 2.0.1. Je ne sais pas si je peux forcer ?
+
+
+## préparer la DB
+
+https://osm2pgsql.org/doc/manual-v1.html#preparing-the-database
+
+### installer PostgreSQL
+
+✅​ déjà fait chez moi
+
+### créer une DB :
+```
+sudo -u postgres createuser osmuser
+sudo -u postgres createdb --encoding=UTF8 --owner=osmuser osm
+sudo -u postgres psql osm --command='CREATE EXTENSION postgis;'
+sudo -u postgres psql osm --command='CREATE EXTENSION hstore;'
+```
+✅​
+
+### ajuster la conf
+
+[astuce](https://stackoverflow.com/questions/3602450/where-does-postgresql-store-configuration-conf-files) pour trouver où est la conf : 
+`psql -U postgres -c 'SHOW config_file'` ou `sudo -u postgres psql -c 'SHOW config_file'`
+
+modifier les valeurs [comme indiqué ici](https://osm2pgsql.org/doc/manual-v1.html#tuning-the-postgresql-server)
+
+puis redémarrage `sudo service postgresql restart`
+
+## importer des données
+
+récupération de bretagne-latest.osm.pbf chez [geofabrik](https://download.geofabrik.de/europe/france/bretagne.html) : 300 Mo
+
+`osm2pgsql -U etienne -d osm -c bretagne-latest.osm.pbf`
+
+⚠️ j'ai eu des pb bizarre de user pour me connecter ...
+
+
