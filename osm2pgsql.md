@@ -79,8 +79,8 @@ En mode match-only
 - que les leisure : 29 MB
 - tous les tags listés dans `default.style` : 2509 MB
 - tous les tags listés dans `default.style` sauf building (élimine ceux qui n'ont que buiding et pas les autres tags listés) : 1392 MB (-45%)
-- tous les tags listés dans `default.style` sauf building et les 3 addr:** :  MB
-- tous les tags listés dans `default.style` sauf les highway :  MB
+- tous les tags listés dans `default.style` sauf building et les 3 addr:** : 1263 MB (-50%)
+- tous les tags listés dans `default.style` sauf building et highway : 1274 MB (-50%)
 - les tags présents dans `moreCategories.yaml` (amenity, diet, theme, shop, leisure, landuse, attraction, emergency, healthcare, tourism, natural, public_transport, bicycle_parking, parking_space, sport, cycling, office ) : 305 MB (-88%)
 
 ## Je continue avec la France
