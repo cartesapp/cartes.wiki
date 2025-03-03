@@ -81,11 +81,63 @@ En mode match-only
 - tous les tags listés dans `default.style` sauf building (élimine ceux qui n'ont que buiding et pas les autres tags listés) : 1392 MB (-45%)
 - tous les tags listés dans `default.style` sauf building et les 3 addr:** : 1263 MB (-50%)
 - tous les tags listés dans `default.style` sauf building et highway : 1274 MB (-50%)
-- les tags présents dans `moreCategories.yaml` (amenity, diet, theme, shop, leisure, landuse, attraction, emergency, healthcare, tourism, natural, public_transport, bicycle_parking, parking_space, sport, cycling, office ) : 305 MB (-88%)
+- les tags présents dans `moreCategories.yaml` (amenity, diet, theme, shop, leisure, landuse, attraction, emergency, healthcare, tourism, natural, public_transport, bicycle_parking, parking_space, sport, cycling, office, recycling ) : 305 MB (-88%)
+- les tags de `moreCategories.yaml` + highway : 606 Mb ➡️​ les highway pèsent 300 MB soit 12% ❌​
+- les tags de `moreCategories.yaml` + place, historic, aerialway, aeroway : 332 MB
+- les tags de `moreCategories.yaml` + place, historic, aerialway, aeroway, man_made, barrier, bicycle : 393 MB
+- les tags de `moreCategories.yaml` + les même + boundary : 762 MB ➡️​ les boundary font 369 MB soit 15% ❌​
+- les tags de `moreCategories.yaml` + les même + building  : 1493 MB ➡️​ les building font 1100 MB soit 45% ❌​
+- les tags de `moreCategories.yaml` + les même + route : 455 MB ➡️​ les route font 62 MB soit 2,5% ✅
+- les tags de `moreCategories.yaml` + les même + railway : 404 MB ➡️​ les railway font 11 MB ✅
+- les tags de `moreCategories.yaml` + les même + surface : 508 MB ➡️​ les surface font 115 MB soit 4,6% (sans doute commun avec highway)
+- les tags de `moreCategories.yaml` + les même + power et power_source :  MB ➡️​ les power font 36 MB ✅
+- et si on enlève les natural ? : il reste 286 MB ➡️​ les natural font 107 MB soit 4,3% ...
 
 ## Je continue avec la France
 
 Le fichier .osm.pbf fait 4,7 Go 🥵​ mais le traitement prend 5 min.
 - les tags présents dans `moreCategories.yaml` : 5 Go (cohérent avec cas Bretagne)
+
+
+### les tags les plus communs en France
+- clés: https://taginfo.geofabrik.de/europe:france/keys
+- tags : https://taginfo.geofabrik.de/europe:france/tags
+
+
+### liste des classiques
+https://wiki.openstreetmap.org/wiki/Map_features
+- aerialway ✅
+- aeroway ✅
+- amenity ✅
+- barrier ✅
+- boundary
+- building ❌​
+- craft
+- emergency​ ✅​
+- geological
+- healthcare ✅
+- highway ❌​
+- historic ✅
+- landuse ✅
+- leisure ✅
+- man_made ✅
+- military
+- natural ✅
+- office ✅
+- place ✅
+- power
+- public_transport ✅
+- railway
+- route
+- shop ✅
+- sport ✅
+- telecom
+- tourism ✅
+- water
+- waterway
+- adresses
+
+- bicycle
+
 
 
