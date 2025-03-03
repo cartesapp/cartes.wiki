@@ -58,13 +58,18 @@ La base fait 2355 MB (cohérent avec [les exemples donnés ici](https://osm2pgsq
 
 ### on filtre en mode match-only
 
-les styles sont là : `/usr/share/osm2pgsql/default.style`
+les styles sont là : `/usr/share/osm2pgsql/default.style` mais à copier dans un dossier sur lequel on a les droits
 
 ```
 # With --hstore-match-only the behavior for tags is the same, but objects are
 # only kept if they have a non-NULL value in one of the columns.
 ```
 donc il faut faire la liste de tous les tags qu'on veut garder. Un objet qui n'a aucun des tags listés n'est pas conservé
+
+Pour supprimer les objets qui n'ont que le tag buiding tout en gardant tout le reste, il faut :
+- lancer la commande avec `--hstore` ​➡️​ ça va mettre tous les tags non listés explicitement dans la colonne hstore)
+- et avec `--hstore-match-only` ​➡️​ pour supprimer les éléments qui n'ont aucun tag listé explicitement
+- et avoir commenté la ligne `#building` dans le fichier de style ​➡️​ pour que building ne soit pas listé explicitement
 
 `osm2pgsql -U etienne -d osm -c -S cartes-match-only.style --hstore --hstore-match-only bretagne-latest.osm.pbf`
 
@@ -73,12 +78,14 @@ En mode match-only
 - que les amenity : 58 MB
 - que les leisure : 29 MB
 - tous les tags listés dans `default.style` : 2509 MB
-- tous les tags listés dans `default.style` sauf building (élimine ceux qui n'ont que buiding et pas les autres tags listés) : 1373 MB
-- les tags présents dans `moreCategories.yaml` (amenity, diet, theme, shop, leisure, landuse, attraction, emergency, healthcare, tourism, natural, public_transport, bicycle_parking, parking_space, sport, cycling, office ) : 305 MB
+- tous les tags listés dans `default.style` sauf building (élimine ceux qui n'ont que buiding et pas les autres tags listés) : 1392 MB (-45%)
+- tous les tags listés dans `default.style` sauf building et les 3 addr:** :  MB
+- tous les tags listés dans `default.style` sauf les highway :  MB
+- les tags présents dans `moreCategories.yaml` (amenity, diet, theme, shop, leisure, landuse, attraction, emergency, healthcare, tourism, natural, public_transport, bicycle_parking, parking_space, sport, cycling, office ) : 305 MB (-88%)
 
 ## Je continue avec la France
 
 Le fichier .osm.pbf fait 4,7 Go 🥵​ mais le traitement prend 5 min.
-- les tags présents dans `moreCategories.yaml` : 5 Go
+- les tags présents dans `moreCategories.yaml` : 5 Go (cohérent avec cas Bretagne)
 
 
