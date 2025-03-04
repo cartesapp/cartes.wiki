@@ -104,40 +104,32 @@ Le fichier .osm.pbf fait 4,7 Go 🥵​ mais le traitement prend 5 min.
 - tags : https://taginfo.geofabrik.de/europe:france/tags
 
 
-### liste des classiques
-https://wiki.openstreetmap.org/wiki/Map_features
-- aerialway ✅
-- aeroway ✅
-- amenity ✅
-- barrier ✅
-- boundary
-- building ❌​
-- craft
-- emergency​ ✅​
-- geological
-- healthcare ✅
-- highway ❌​
-- historic ✅
-- landuse ✅
-- leisure ✅
-- man_made ✅
-- military
-- natural ✅
-- office ✅
-- place ✅
-- power
-- public_transport ✅
-- railway
-- route
-- shop ✅
-- sport ✅
-- telecom
-- tourism ✅
-- water
-- waterway
-- adresses
+## Combien pèse chaque tag dans la BDD osm2pgsql ?
 
-- bicycle
+Sources d'inspiration pour identifier les tags utiles à garder :
+- moreCategories.yaml
+- schéma OMT : https://openmaptiles.org/schema/#poi
+- clés les plus classiques en Enrope : https://taginfo.geofabrik.de/europe/keys
+- liste des map features classiques : https://wiki.openstreetmap.org/wiki/Map_features
+
+Et voici le résultat : (tableau complet ici : https://lite.framacalc.org/wafkmc7t18-ad6k )
+
+- Les trop gros, qu'on doit ne pas inclure si on veut une base légère
+
+![image](https://github.com/user-attachments/assets/cd04ef25-3140-4f91-8a34-c7981c0c4c39)
+
+- Les déjà inclus (sauf 2 lourds) : BDD de 95 MB pour la Bretagne (sur 2500 MB si on importe tout) et 1,5 GB pour la France (extrapolation cohérente)
+
+![image](https://github.com/user-attachments/assets/5cabf609-9f18-4d84-8cca-23f8914a46eb)
+
+- Ceux qu'il serait bien d'inclure aussi (présents dans les tuiles, ou grands classiques, ou qu'on veut mettre en avant)
+
+![image](https://github.com/user-attachments/assets/233e3667-8a33-43a9-83a0-5564b7812bfa)
+
+- et encore quelques autres que j'avais listés mais qui ne me paraissent pas utiles
+
+![image](https://github.com/user-attachments/assets/6c117d0f-b7e8-41be-94a0-738709d081a5)
+
 
 
 
