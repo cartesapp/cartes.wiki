@@ -133,6 +133,7 @@ Et voici le résultat : (tableau complet ici : https://lite.framacalc.org/wafkmc
 - encore d'autres que j'avais listés mais qui alourdissent vraiment fortement la base. Avec ceux là en plus, on passe à :
   - 777 MB pour la Bretagne
   - 10 GB pour la France (mais la base fait jusqu'à 25 GB pendant le calcul)
+  - x7 pour l'Europe ? (si la France est représentative de l'Europe)
 
 ![image](https://github.com/user-attachments/assets/4011991d-7962-4a5c-8d7c-9bc86c749cef)
 
