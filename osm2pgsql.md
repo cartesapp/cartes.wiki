@@ -118,17 +118,22 @@ Et voici le résultat : (tableau complet ici : https://lite.framacalc.org/wafkmc
 
 ![image](https://github.com/user-attachments/assets/cd04ef25-3140-4f91-8a34-c7981c0c4c39)
 
-- Les déjà inclus (sauf 2 lourds) : BDD de 95 MB pour la Bretagne (sur 2500 MB si on importe tout) et 1,5 GB pour la France (extrapolation cohérente)
+- Les déjà inclus (sauf 2 lourds) : la BDD fait
+  - 95 MB pour la Bretagne (sur 2500 MB si on importe tout)
+  - 1,5 GB pour la France (extrapolation cohérente)
 
 ![image](https://github.com/user-attachments/assets/5cabf609-9f18-4d84-8cca-23f8914a46eb)
 
-- Ceux qu'il serait bien d'inclure aussi (présents dans les tuiles, ou grands classiques, ou qu'on veut mettre en avant)
+- Ceux qu'il serait bien d'inclure aussi (présents dans les tuiles, ou grands classiques, ou qu'on veut mettre en avant). En les rajoutant la BDD pèse :
+  - 3,7 GB pour la France
 
-![image](https://github.com/user-attachments/assets/233e3667-8a33-43a9-83a0-5564b7812bfa)
+![image](https://github.com/user-attachments/assets/0a7ecf34-d983-4c3f-89d2-e7b664c03334)
 
-- et encore quelques autres que j'avais listés mais qui ne me paraissent pas utiles
+- encore d'autres que j'avais listés mais qui alourdissent vraiment fortement la base, elle fait :
+  - 777 MB pour la Bretagne
+  - 10 GB pour la France (mais la base fait jusqu'à 25 GB pendant le calcul)
 
-![image](https://github.com/user-attachments/assets/6c117d0f-b7e8-41be-94a0-738709d081a5)
+![image](https://github.com/user-attachments/assets/678e787a-5dd3-4912-8045-478deb22037c)
 
 
 
