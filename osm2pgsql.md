@@ -125,16 +125,16 @@ Et voici le résultat : (tableau complet ici : https://lite.framacalc.org/wafkmc
 ![image](https://github.com/user-attachments/assets/5cabf609-9f18-4d84-8cca-23f8914a46eb)
 
 - Ceux qu'il serait bien d'inclure aussi (présents dans les tuiles, ou grands classiques, ou qu'on veut mettre en avant). En les rajoutant la BDD pèse :
-  - 242 MB pour la Bretagne
+  - 245 MB pour la Bretagne
   - 3,7 GB pour la France
 
-![image](https://github.com/user-attachments/assets/0a7ecf34-d983-4c3f-89d2-e7b664c03334)
+![image](https://github.com/user-attachments/assets/b9c1db4f-31d7-4ca7-8773-64f8807c5b15)
 
-- encore d'autres que j'avais listés mais qui alourdissent vraiment fortement la base, elle fait :
+- encore d'autres que j'avais listés mais qui alourdissent vraiment fortement la base. Avec ceux là en plus, on passe à :
   - 777 MB pour la Bretagne
   - 10 GB pour la France (mais la base fait jusqu'à 25 GB pendant le calcul)
 
-![image](https://github.com/user-attachments/assets/678e787a-5dd3-4912-8045-478deb22037c)
+![image](https://github.com/user-attachments/assets/4011991d-7962-4a5c-8d7c-9bc86c749cef)
 
 
 
