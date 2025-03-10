@@ -126,7 +126,7 @@ Et voici le résultat : (tableau complet ici : https://lite.framacalc.org/wafkmc
 
 - Ceux qu'il serait bien d'inclure aussi (présents dans les tuiles, ou grands classiques, ou qu'on veut mettre en avant). En les rajoutant la BDD pèse :
   - 245 MB pour la Bretagne
-  - 3,7 GB pour la France
+  - 3,7 GB pour la France => deviens 4,7 GB en incluant des metadata avec --extra-attributes
 
 ![image](https://github.com/user-attachments/assets/b9c1db4f-31d7-4ca7-8773-64f8807c5b15)
 
