@@ -21,8 +21,8 @@ Ah mais zut, je pensais qu'il y aurait un fil de discussion en dessous comme sur
 | cachés        | jardinerie, serrurier, cuisiniste  |
 |               | magasin de décoration, ustensiles de cuisine |
 |               | magasin de puériculture |
-| non intégrés  | antiquaire, brocante, tapis, lits/literie/linge, |
-|               | peinture, tissu, maroquinerie/sacs |
+| autres idées  | antiquaire, brocante, tapis, lits/literie/linge, |
+| (non intégré) | peinture, tissu, maroquinerie/sacs |
 |               | kiosk |
 |               | charity, second_hand, variety_store |
 
@@ -45,8 +45,8 @@ Ah mais zut, je pensais qu'il y aurait un fil de discussion en dessous comme sur
 |               | vétérinaire |
 | cachés        | maison de santé, don du sang, labo d'analyse |
 |               | podologue, kiné, sage-femme, orthophoniste, psychologue |
-| non intégrés  | opticien, audioprothésiste|
-|               | orthoptiste, diététicien |
+| autres idées  | opticien, audioprothésiste|
+| (non intégré) | orthoptiste, diététicien |
 |               | osthéopathe, ergothérapeute, chiropracteur, psychomotricien |
 |               | médecine alternative, médecine complémentaire, médecine naturelle, conseil |
 
@@ -68,8 +68,8 @@ Ah mais zut, je pensais qu'il y aurait un fil de discussion en dessous comme sur
 | cachés        | préfecture |
 |               |  |
 |               |  |
-| non intégrés  | conseil départemental, conseil régional |
-|               | CAF, CPAM, centre des impots, urssaf |
+| autres idées  | conseil départemental, conseil régional |
+| (non intégré) | CAF, CPAM, centre des impots, urssaf |
 |               | France Services |
 
 
