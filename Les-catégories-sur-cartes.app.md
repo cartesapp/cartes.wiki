@@ -13,17 +13,18 @@ Ah mais zut, je pensais qu'il y aurait un fil de discussion en dessous comme sur
 ### Liste
 | visibilité    | catégories |
 |---------------|---------|
-| visibles      | vêtements, chaussures, téléphonie |
+| visibles      | vêtements, chaussures, téléphonie, bijouterie, opticien |
 |               | centre commercial |
 |               | fleuriste, magasin de bricolage |
 |               | magasin de meubles |
 |               | casier à colis (à déplacer ?) |
 | cachés        | jardinerie, serrurier, cuisiniste  |
 |               | magasin de décoration, ustensiles de cuisine |
-|               |  |
+|               | magasin de puériculture |
 | non intégrés  | antiquaire, brocante, tapis, lits/literie/linge, |
-|               | peinture, |
-|               |  |
+|               | peinture, tissu, maroquinerie/sacs |
+|               | kiosk |
+|               | charity, second_hand, variety_store |
 
 # Santé
 
