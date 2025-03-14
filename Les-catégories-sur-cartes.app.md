@@ -2,6 +2,29 @@ Cette page liste les catégories par groupe comme dans le menu (en espérant que
 
 Ah mais zut, je pensais qu'il y aurait un fil de discussion en dessous comme sur gitlab mais même pas...
 
+# Commerces non alimentaires
+
+### Sources d'idées de tags
+- https://wiki.openstreetmap.org/wiki/FR:Key:shop en prenant surtout ceux qui ont une icone sur la carte OSM standard
+
+### Principe / Remarques
+- y
+
+### Liste
+| visibilité    | catégories |
+|---------------|---------|
+| visibles      | vêtements, chaussures, téléphonie |
+|               | centre commercial |
+|               | fleuriste, magasin de bricolage |
+|               | magasin de meubles |
+|               | casier à colis (à déplacer ?) |
+| cachés        | jardinerie, serrurier, cuisiniste  |
+|               | magasin de décoration, ustensiles de cuisine |
+|               |  |
+| non intégrés  | antiquaire, brocante, tapis, lits/literie/linge, |
+|               | peinture, |
+|               |  |
+
 # Santé
 
 ### Sources d'idées de tags
@@ -50,7 +73,7 @@ Ah mais zut, je pensais qu'il y aurait un fil de discussion en dessous comme sur
 
 
 
-# Template de groupe
+# Template de groupe (à conserver)
 
 ### Sources d'idées de tags
 - x
