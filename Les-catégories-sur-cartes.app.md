@@ -13,18 +13,18 @@ Ah mais zut, je pensais qu'il y aurait un fil de discussion en dessous comme sur
 
 ### Liste
 à jour 14/03/25 
-| visibilité   | catégories |
-|--------------|------------|
-| visibles     | hôpital, clinique, pharmacie |
-|              | défibrillateur |
-|              | médecin, dentiste, infirmière |
-|              | vétérinaire |
-| caché        | maison de santé, don du sang, labo d'analyse |
-|              | podologue, kiné, sage-femme, orthophoniste, psychologue |
-| non intégré  | opticien, audioprothésiste|
-|              | orthoptiste, diététicien |
-|              | osthéopathe, ergothérapeute, chiropracteur, psychomotricien |
-
+| visibilité    | catégories |
+|---------------|------------|
+| visibles      | hôpital, clinique, pharmacie |
+|               | défibrillateur |
+|               | médecin, dentiste, infirmière |
+|               | vétérinaire |
+| cachés        | maison de santé, don du sang, labo d'analyse |
+|               | podologue, kiné, sage-femme, orthophoniste, psychologue |
+| non intégrés  | opticien, audioprothésiste|
+|               | orthoptiste, diététicien |
+|               | osthéopathe, ergothérapeute, chiropracteur, psychomotricien |
+|               | médecine alternative, médecine complémentaire, médecine naturelle, conseil |
 
 # Template de groupe
 
@@ -35,14 +35,14 @@ Ah mais zut, je pensais qu'il y aurait un fil de discussion en dessous comme sur
 - y
 
 ### Liste
-| visibilité   | catégories |
-|--------------|---------|
-| visibles     |  |
-|              |  |
-|              |  |
-| caché        |  |
-|              |  |
-|              |  |
-| non intégré  |  |
-|              |  |
-|              |  |
+| visibilité    | catégories |
+|---------------|---------|
+| visibles      |  |
+|               |  |
+|               |  |
+| cachés        |  |
+|               |  |
+|               |  |
+| non intégrés  |  |
+|               |  |
+|               |  |
