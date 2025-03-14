@@ -26,6 +26,30 @@ Ah mais zut, je pensais qu'il y aurait un fil de discussion en dessous comme sur
 |               | osthéopathe, ergothérapeute, chiropracteur, psychomotricien |
 |               | médecine alternative, médecine complémentaire, médecine naturelle, conseil |
 
+# Services publics
+
+### Sources d'idées de tags
+- https://wiki.openstreetmap.org/wiki/France/Services_Publics
+
+### Principe / Remarques
+- 
+
+### Liste
+| visibilité    | catégories |
+|---------------|---------|
+| visibles      | mairie, police, pompiers, justice |
+|               | agence postale, boite aux lettres |
+|               | France Travail |
+|               | Établissement scolaire (à déplacer ?) |
+| cachés        | préfecture |
+|               |  |
+|               |  |
+| non intégrés  | conseil départemental, conseil régional |
+|               | CAF, CPAM, centre des impots, urssaf |
+|               | France Services |
+
+
+
 # Template de groupe
 
 ### Sources d'idées de tags
