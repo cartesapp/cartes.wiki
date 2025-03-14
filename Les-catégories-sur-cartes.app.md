@@ -36,7 +36,6 @@ Ah mais zut, je pensais qu'il y aurait un fil de discussion en dessous comme sur
 - donc peut-être plutôt référencer des catégories liées à la santé mais hors du scope de doctolib (pharmacies, défibrillateur, ...)
 
 ### Liste
-à jour 14/03/25 
 | visibilité    | catégories |
 |---------------|------------|
 | visibles      | hôpital, clinique, pharmacie |
