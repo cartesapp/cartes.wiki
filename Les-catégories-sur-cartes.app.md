@@ -1,5 +1,7 @@
 Cette page liste les catégories par groupe comme dans le menu (en espérant que ça reste à jour).
 
+Ah mais zut, je pensais qu'il y aurait un fil de discussion en dessous comme sur gitlab mais même pas...
+
 # Santé
 
 ### Sources d'idées de tags
