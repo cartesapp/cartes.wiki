@@ -10,7 +10,6 @@ Ah mais zut, je pensais qu'il y aurait un fil de discussion en dessous comme sur
 ### Principe / Remarques
 - on n'est pas non plus doctolib, on va pas lister toutes les catégories de spécialistes
 - donc peut-être plutôt référencer des catégories liées à la santé mais hors du scope de doctolib (pharmacies, défibrillateur, ...)
-- on met où les opticiens et audioprothésistes ? c'est plutôt des shop, mais ?
 
 ### Liste
 à jour 14/03/25 
@@ -22,7 +21,9 @@ Ah mais zut, je pensais qu'il y aurait un fil de discussion en dessous comme sur
 |              | vétérinaire |
 | caché        | maison de santé, don du sang, labo d'analyse |
 |              | podologue, kiné, sage-femme, orthophoniste, psychologue |
-| non intégré  | (à compléter)|
+| non intégré  | opticien, audioprothésiste|
+|              | orthoptiste, diététicien |
+|              | osthéopathe, ergothérapeute, chiropracteur, psychomotricien |
 
 
 # Template de groupe
