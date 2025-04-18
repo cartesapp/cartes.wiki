@@ -4,78 +4,11 @@ Ah mais zut, je pensais qu'il y aurait un fil de discussion en dessous comme sur
 
 ---------------------
 
-# Animaux
-
-# Culture
-
-### Sources d'idées de tags
-- x
-
-### Principe / Remarques
-- y
-
-### Liste
-| visibilité    | catégories |
-|---------------|---------|
-| visibles      | Presse, Bibliothèque, librairie, Musée, Galerie d'art, Centre artistique et culturel, Théâtre, Cinéma |
-|               |  |
-|               |  |
-|               |  |
-|               |  |
-| cachés        | boite à livres |
-|               |  |
-|               |  |
-| autres idées  |  |
-| (non intégré) |  |
-|               |  |
-|               |  |
 
 
-# Économie circulaire
 
-# Éducation / Apprentissage
 
-### Sources d'idées de tags
-- x
 
-### Principe / Remarques
-- y
-
-### Liste
-| visibilité    | catégories |
-|---------------|---------|
-| visibles      | école maternelle, école primaire, école élémentaire, collège, lycée, université, grandes écoles |
-|               |  |
-|               |  |
-| cachés        | école de formation pro, auto-école, école de musique, école de danse |
-|               |  |
-|               |  |
-| non intégrés  |  |
-|               |  |
-|               |  |
-
-# Enfance
-
-*à ventiler peut-être, mais je bloque sur les maisons d'ass mat et les crèches*
-
-### Sources d'idées de tags
-- x
-
-### Principe / Remarques
-- y
-
-### Liste
-| visibilité    | catégories |
-|---------------|---------|
-| visibles      | aire de jeux publique, parcs, crèche, Mam & assmat, école maternelle, école élémentaire, aire de jeux commerciale (je sais pas comment appeler ça) |
-|               |  |
-|               |  |
-| cachés        |  |
-|               |  |
-|               |  |
-| non intégrés  |  |
-|               |  |
-|               |  |
 
 # Loisirs
 
