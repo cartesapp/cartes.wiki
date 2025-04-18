@@ -4,27 +4,6 @@ Ah mais zut, je pensais qu'il y aurait un fil de discussion en dessous comme sur
 
 ---------------------
 
-# Administration
-
-### Sources d'idées de tags
-- x
-
-### Principe / Remarques
-- y
-
-### Liste
-| visibilité    | catégories |
-|---------------|---------|
-| visibles      | préfecture, mairie, maison france services, france travail, tribunal, CAF, Impots |
-|               |  |
-|               |  |
-| cachés        | conseil départemental, conseil régional, URSSAF |
-|               |  |
-|               |  |
-| non intégrés  |  |
-|               |  |
-|               |  |
-
 # Animaux
 
 # Culture
