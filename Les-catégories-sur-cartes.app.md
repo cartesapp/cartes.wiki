@@ -76,26 +76,6 @@ Ah mais zut, je pensais qu'il y aurait un fil de discussion en dessous comme sur
 |               |  |
 |               |  |
 
-# Déchets / Poubelle
-
-### Sources d'idées de tags
-- x
-
-### Principe / Remarques
-- y
-
-### Liste
-| visibilité    | catégories |
-|---------------|---------|
-| visibles      | déchetterie, verre, vêtements, emballages, cartons, ordures ménagères, poubelle |
-|               |  |
-|               |  |
-| cachés        | ampoules, cartouches, piles, compost |
-|               |  |
-|               |  |
-| non intégrés  |  |
-|               |  |
-|               |  |
 
 # Économie circulaire
 
