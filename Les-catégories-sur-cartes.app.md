@@ -27,31 +27,6 @@ Ah mais zut, je pensais qu'il y aurait un fil de discussion en dessous comme sur
 
 # Animaux
 
-# Commerces non alimentaires
-
-### Sources d'idées de tags
-- https://wiki.openstreetmap.org/wiki/FR:Key:shop en prenant surtout ceux qui ont une icone sur la carte OSM standard
-- https://pleper.com/index.php?do=tools&sdo=apple_maps_categories
-
-### Principe / Remarques
-- y
-
-### Liste
-| visibilité    | catégories |
-|---------------|---------|
-| visibles      | vêtements, chaussures, téléphonie, bijouterie, opticien |
-|               | centre commercial |
-|               | fleuriste, magasin de bricolage |
-|               | magasin de meubles |
-|               | casier à colis (à déplacer ?) |
-| cachés        | jardinerie, serrurier, cuisiniste  |
-|               | magasin de décoration, ustensiles de cuisine |
-|               | magasin de puériculture |
-| autres idées  | antiquaire, brocante, tapis, lits/literie/linge, |
-| (non intégré) | peinture, tissu, maroquinerie/sacs |
-|               | kiosk |
-|               | charity, second_hand, variety_store |
-
 # Culture
 
 ### Sources d'idées de tags
