@@ -137,26 +137,12 @@ Ah mais zut, je pensais qu'il y aurait un fil de discussion en dessous comme sur
 
 # Services publics
 
-### Sources d'idées de tags
-- https://wiki.openstreetmap.org/wiki/France/Services_Publics
-
-### Principe / Remarques
-- *Trop fourre-tout, et puis le service public est parfois délégué à des entreprises à missions de service public...*
-*Je propose de garder les services administratifs d'un côté et de ventiler les autres dans des catégories différentes.*
-
 ### Liste
 | visibilité    | catégories |
 |---------------|---------|
-| visibles      | mairie, police, pompiers, justice |
+| visibles      | police, pompiers |
 |               | agence postale, boite aux lettres |
-|               | France Travail |
 |               | Établissement scolaire (à déplacer ?) |
-| cachés        | préfecture |
-|               |  |
-|               |  |
-| autres idées  | conseil départemental, conseil régional |
-| (non intégré) | CAF, CPAM, centre des impots, urssaf |
-|               | France Services |
 
 
 ---------------------
